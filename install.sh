@@ -1,4 +1,9 @@
 #!/bin/bash
+#
+# Install php-switch-scripts and allow every user to run php-switch
+# without a sudo password.
+# Usage: bash install.sh   (asks for your sudo password once)
+
 set -euo pipefail
 
 REPO_URL="https://github.com/sunnysideup/php-switch-scripts.git"
