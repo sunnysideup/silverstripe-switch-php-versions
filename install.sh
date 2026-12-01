@@ -5,4 +5,5 @@ cd php-switch-scripts/
 bash setup.sh
 cd ..
 mv php-switch-scripts/php-switch /usr/local/bin/
+sudo install -o root -g root -m 0755 php-switch /usr/local/bin/php-switch
 
